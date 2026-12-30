@@ -1,6 +1,6 @@
 cask "screenact" do
-  version "1.2.5,94"
-  sha256 "1dab32caeb80b4768b8edbca1e007d3ff170266e98bae287d68af13269e161ef"
+  version "1.2.6,95"
+  sha256 "9aaa823a749907aac86d8508bbf400600046fbe52ca7d079da336daa289f8c56"
 
   url "https://screenact.app/download/ScreenAct-#{version.csv.first}-#{version.csv.second}.dmg"
   name "ScreenAct"
